@@ -1,0 +1,322 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #24292e;
+    background-color: #f6f8fa;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Styles */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #0366d6;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #586069;
+    margin-bottom: 5px;
+}
+
+.generated-date {
+    font-size: 0.9rem;
+    color: #6a737d;
+}
+
+/* Summary Section */
+.summary {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.summary h2 {
+    margin-bottom: 20px;
+    color: #24292e;
+    font-size: 1.8rem;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.summary-card {
+    text-align: center;
+    padding: 20px;
+    background: #f6f8fa;
+    border-radius: 8px;
+    border: 1px solid #e1e4e8;
+    transition: transform 0.2s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.summary-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0366d6;
+    margin-bottom: 5px;
+}
+
+.summary-label {
+    font-size: 0.9rem;
+    color: #586069;
+    font-weight: 500;
+}
+
+/* Repository Section */
+.repositories h2 {
+    margin-bottom: 30px;
+    color: #24292e;
+    font-size: 1.8rem;
+}
+
+.repo-card {
+    background: white;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.repo-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.repo-header {
+    padding: 25px;
+    border-bottom: 1px solid #e1e4e8;
+    background: #f6f8fa;
+}
+
+.repo-title {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.repo-title a {
+    color: #0366d6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.repo-title a:hover {
+    text-decoration: underline;
+}
+
+.private-badge {
+    display: inline-block;
+    background: #f1c232;
+    color: #1d2125;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.repo-description {
+    color: #586069;
+    font-size: 1rem;
+}
+
+.repo-content {
+    padding: 25px;
+}
+
+/* Repository Stats */
+.repo-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #f6f8fa;
+    border-radius: 6px;
+    border: 1px solid #e1e4e8;
+}
+
+.stat-label {
+    font-weight: 600;
+    color: #586069;
+    font-size: 0.9rem;
+}
+
+.stat-value {
+    font-weight: 600;
+    color: #24292e;
+    font-size: 0.9rem;
+}
+
+/* Heatmap Styles */
+.heatmaps-container {
+    margin-top: 20px;
+}
+
+.heatmaps-title {
+    margin-bottom: 20px;
+    color: #24292e;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.yearly-heatmap {
+    margin-bottom: 25px;
+    padding: 20px;
+    background: #fefefe;
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+}
+
+.year-header {
+    margin-bottom: 15px;
+}
+
+.year-title {
+    color: #24292e;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Cal-HeatMap styling */
+.cal-heatmap {
+    margin: 10px 0;
+}
+
+/* Override Cal-HeatMap default styles to match GitHub style */
+.cal-heatmap .graph {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+.cal-heatmap .graph-label {
+    font-size: 11px;
+    color: #586069;
+    font-weight: 500;
+}
+
+.cal-heatmap .subdomain-text {
+    font-size: 11px;
+    color: #586069;
+}
+
+/* Custom tooltip styling */
+.ch-tooltip {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 5px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+/* Legend for Cal-HeatMap */
+.heatmap-legend {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    font-size: 11px;
+    color: #586069;
+    justify-content: flex-end;
+}
+
+.legend-colors {
+    display: flex;
+    gap: 2px;
+}
+
+.legend-day {
+    width: 15px;
+    height: 15px;
+    border-radius: 2px;
+}
+
+.legend-level-0 { background-color: #ebedf0; }
+.legend-level-1 { background-color: #9be9a8; }
+.legend-level-2 { background-color: #40c463; }
+.legend-level-3 { background-color: #30a14e; }
+.legend-level-4 { background-color: #216e39; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .header h1 {
+        font-size: 2rem;
+    }
+    
+    .summary-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+    }
+    
+    .repo-stats {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 10px;
+    }
+    
+    .cal-heatmap {
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .summary-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .repo-stats {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .cal-heatmap {
+        overflow-x: auto;
+        padding-bottom: 10px;
+    }
+    
+    .yearly-heatmap {
+        padding: 15px;
+    }
+}
