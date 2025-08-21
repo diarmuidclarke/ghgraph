@@ -4,12 +4,12 @@ A Python tool that generates beautiful HTML reports showing your GitHub commit a
 
 ## Features
 
-- =� **Yearly Calendar Heatmaps** - Visual commit activity for each repository by year
-- = **All Branches** - Analyzes commits from every branch, not just main/master
-- = **Private Repository Support** - Access your private repos with GitHub token
-- =� **Responsive Design** - Mobile-friendly HTML reports
-- � **Caching System** - Fast re-generation using cached data
-- <� **Professional Styling** - GitHub-style appearance with Cal-HeatMap
+- :bar_chart: **Yearly Calendar Heatmaps** - Visual commit activity for each repository by year
+- :arrows_counterclockwise: **All Branches** - Analyzes commits from every branch, not just main/master
+- :lock: **Private Repository Support** - Access your private repos with GitHub token
+- :iphone: **Responsive Design** - Mobile-friendly HTML reports
+- :rocket: **Caching System** - Fast re-generation using cached data
+- :art: **Professional Styling** - GitHub-style appearance with Cal-HeatMap
 
 ## Quick Start
 
@@ -72,10 +72,10 @@ This skips API calls and uses previously fetched data.
 ## Repository Analysis
 
 The tool analyzes:
--  All branches in each repository
--  Commit history from all years
--  Only repositories you own (not collaborations)
--  Both public and private repositories (with token)
+- :heavy_check_mark: All branches in each repository
+- :heavy_check_mark: Commit history from all years
+- :heavy_check_mark: Only repositories you own (not collaborations)
+- :heavy_check_mark: Both public and private repositories (with token)
 
 ## Output
 
